@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Writing Checker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>IELTS Writing Task 2 Checker</h1>
+            <p>Write your Task 2 question and essay, then get AI-based feedback.</p>
+        </header>
+
+        <main class="grid">
+            <section class="card">
+                <label for="question">Task 2 Question</label>
+                <textarea id="question" placeholder="Paste your IELTS Writing Task 2 question here..."></textarea>
+            </section>
+
+            <section class="card">
+                <label for="essay">Your Essay</label>
+                <textarea id="essay" placeholder="Write or paste your essay here..."></textarea>
+                <div class="bottom-row">
+                    <span id="wordCount">0 words</span>
+                    <button id="checkBtn">Check Writing</button>
+                </div>
+            </section>
+        </main>
+
+        <section id="result" class="result hidden"></section>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
