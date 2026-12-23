@@ -65,8 +65,8 @@ ielts-writing-checker-api/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/ielts-writing-checker-api.git
-cd ielts-writing-checker-api
+git clone https://github.com/alproger/writing_checker_API.git
+cd writing_checker_API
 ```
 
 Create a virtual environment:
